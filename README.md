@@ -170,7 +170,7 @@ npx promptfoo eval --config config/promptfoo.yaml
 
 Set `OPENAI_API_KEY` before running an evaluation.
 
-## Project layout
+##  Project layout
 
 ```text
 src/
