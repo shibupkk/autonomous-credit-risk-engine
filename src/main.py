@@ -6,7 +6,7 @@ from src.core.graph import app_graph
 from src.schemas.portfolio import RiskState
 
 app = FastAPI(
-    title="Fintech Autonomous Credit Risk Engine",
+    title="Autonomous Credit Risk Engine",
     version="1.0.0",
     description="Multi-agent credit underwriting and compliance pipeline."
 )
@@ -20,7 +20,7 @@ class CreditAssessmentRequest(BaseModel):
 
 @app.get("/health")
 async def health_check():
-    return {"status": "healthy", "service": "fintech-agent-engine"}
+    return {"status": "healthy", "service": "autonomous-credit-risk-engine"}
 
 @app.post("/api/v1/assess-credit", response_model=RiskState)
 async def assess_credit_risk(request: CreditAssessmentRequest):

@@ -2,7 +2,7 @@
 services:
   qdrant:
     image: qdrant/qdrant:latest
-    container_name: fintech-qdrant
+    container_name: credit-risk-qdrant
     restart: unless-stopped
     ports:
       - "6333:6333" # REST API
@@ -19,7 +19,7 @@ services:
     build:
       context: .
       dockerfile: Dockerfile
-    container_name: fintech-agent-api
+    container_name: credit-risk-engine-api
     restart: unless-stopped
     ports:
       - "8000:8000"
@@ -29,7 +29,7 @@ services:
       # Optional: Add LangSmith tracing variables when ready
       # - LANGCHAIN_TRACING_V2=true
       # - LANGCHAIN_API_KEY=${LANGCHAIN_API_KEY}
-      # - LANGCHAIN_PROJECT=fintech-credit-engine
+      # - LANGCHAIN_PROJECT=autonomous-credit-risk-engine
     depends_on:
       qdrant:
         condition: service_healthy

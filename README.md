@@ -1,4 +1,4 @@
-# Fintech Autonomous Credit Risk Engine
+# Autonomous Credit Risk Engine
 
 A multi-agent credit underwriting service that combines deterministic financial analysis, SEC filing retrieval, and compliance checks. The service exposes a FastAPI endpoint and uses LangGraph to coordinate the agent workflow.
 
@@ -120,7 +120,7 @@ Response:
 ```json
 {
   "status": "healthy",
-  "service": "fintech-agent-engine"
+  "service": "autonomous-credit-risk-engine"
 }
 ```
 
